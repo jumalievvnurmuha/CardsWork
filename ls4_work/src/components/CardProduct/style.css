@@ -1,0 +1,59 @@
+.card_person{
+    width: 260px;
+    height: 240px;
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+h1 {
+  width: 1454px;
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+
+h5{
+    text-align: center;
+    font-size: 22px;
+}
+
+h6{
+    text-align: center;
+    font-size: 16px;
+    position: relative;
+    bottom: 28px;
+    font-weight: 600;
+}
+
+.person_number{
+    text-align: center;
+    font-size: 15px;
+    position: relative;
+    bottom: 45px;
+    font-weight: 400;
+}
+
+.rob_btn{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 40px;
+}
+
+.rob_btn button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #ff0000;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  display: flex;
+  align-items: center;
+}
+.rob_btn button:hover {
+  border-color: #000000;
+}
